@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'FabricMDL2Icons';
+  src: url('https://spoprod-a.akamaihd.net/files/fabric/assets/icons/fabricmdl2icons-2.53.woff2') format('woff2');
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #323130;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --animate-slide-left: slide-left 0.4s ease-out forwards;
+  --animate-slide-right: slide-right 0.4s ease-out forwards;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Segoe UI", "Segoe UI Web (West European)", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: auto;
+}
+
+[data-sonner-toast] {
+  background: #111827 !important;
+  color: white !important;
+  border: 1px solid #374151 !important;
+}
+
+button {
+  cursor: pointer;
+}
